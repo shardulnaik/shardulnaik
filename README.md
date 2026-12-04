@@ -26,9 +26,9 @@ Architecting AI workflows and RAG agents, building high-throughput REST APIs wit
 
 ### 📌 More Info:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shardul-naik-13550a240)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=LeetCode&logoColor=black)](https://leetcode.com/u/SeemsToBeAlpha/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-171515?style=flat&logo=vercel&logoColor=grey)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat)](https://www.linkedin.com/in/shardul-naik-13550a240)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFD43B?style=flat)](https://leetcode.com/u/SeemsToBeAlpha/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-E1306C?style=flat)](#)
 
 > *"We are transitioning from telling computers how to solve a problem, to telling them what problem to solve."*  
 > — **Andrej Karpathy**
